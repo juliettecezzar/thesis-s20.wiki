@@ -1,5 +1,5 @@
-Register for the AIGA/NY Job Fair:
-https://www.eventbrite.com/e/aiga-ny-job-fair-tickets-88938873565?discount=Parsons
+* Register for the AIGA/NY Job Fair:
+https://www.eventbrite.com/e/aiga-ny-job-fair-tickets-88938873565?discount=Parsons.
 This is a meet-and-greet, not a portfolio review. You'll be going to see what's out there.
 
 
