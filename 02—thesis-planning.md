@@ -38,7 +38,7 @@ Figma Basics: https://www.youtube.com/playlist?list=PLXDU_eVOJTx6zk5MDarIs0asNoZ
 
 * **Max**: Sketch out five different ways that a dominant/lead text (in your case, the official-is history of piracy) could interact with secondary text and images that tell the sub-story. Pull your history text from last semester into a google doc. Post these five sketches and that document onto your blog.
 
-* Delaney: 
+
 
 ## IN CLASS
 You will do a series of exercises in class today to flex your ability to translate an idea to a different intended audience without the baggage of it being your project.
