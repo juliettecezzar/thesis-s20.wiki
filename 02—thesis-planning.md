@@ -1,8 +1,15 @@
+## FOR NEXT FRIDAY
+
 * Register for the AIGA/NY Job Fair:
 https://www.eventbrite.com/e/aiga-ny-job-fair-tickets-88938873565?discount=Parsons.
 This is a meet-and-greet, not a portfolio review. You'll be going to see what's out there.
 
+* Make sure that you have your notes and three audience sketches up on your blog.
 
+* Get started on your project.
+
+
+## IN CLASS
 You will do a series of exercises in class today to flex your ability to translate an idea to a different intended audience without the baggage of it being your project.
 
 ### Shared plans (9:15–9:45)
@@ -27,4 +34,6 @@ Reconvene with your partner. Share the results, 15 minutes per person.
 
 ### Share back with the class (1:45–2:45)
 Share back with the class.
+
+
 
