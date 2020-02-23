@@ -1,0 +1,2 @@
+Some general observations.
+Many of you are trying to do a project incrementally, like you're baking a cake from the bottom to the top. Zoom out and thing of the whole; zoom in and make iterations to arrive at form. Make the whole thing.
