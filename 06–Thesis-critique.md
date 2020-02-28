@@ -14,6 +14,8 @@ Some notes from today:
 * [Ming Romantic, Chinese typeface by YuJune Park and Caspar Lam](https://eyeondesign.aiga.org/ming-romantic-a-complete-reimagining-of-chinese-type/)
 * [On Apple packaging](https://www.personalics.com/2016/02/03/sensory-design-packaging/)
 * [How to drill a hole through a book](https://www.youtube.com/watch?v=bmtwM4YSltw)
+* [Carly Ayres lecture from last week on Youtube](https://www.youtube.com/watch?v=sBw_zGu4TvE)
+* [Isabel Urbina Peña from three weeks ago](https://www.youtube.com/watch?v=TippP7GAmAo)
 
 Please let me know if I forgot anything I said I was going to post!
 
