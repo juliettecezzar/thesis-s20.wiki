@@ -5,6 +5,8 @@
 
 * Write 200 words about the design questions addressed in your thesis. Put this in a google doc and link to it from your blog. We talked about some of these today. So, to use Isabella's project as an example: not "my thesis is about ai" but "My thesis is asking how design can create a new experience across a laptop, phone, and other devices." What question is your thesis asking? It can be a question about the form, about audience, about culture, about all the things we talked about today.
 
+* If your final thesis project is a printed thing, sketch out how you could translate it to digital media. Digital design means communicating with people on their screens, ideally every which way (website, social media, apps, etc.). 
+
 * Make the next iteration of your project. The whole thing, at the full scale. It's ok if you're missing content, because the thesis isn't about the content. All the content does is show what you're interested in. 
 
 ## Class notes
