@@ -19,6 +19,7 @@
 * While we're on it, Cal Newport also wrote [Digital Minimalism](https://www.calnewport.com/books/digital-minimalism/), which you should all read
 * Also you should read or listen to [Make it Stick](https://www.amazon.com/Make-Stick-Science-Successful-Learning/dp/0674729013) by Peter C Brown to figure out how to maximize your learning; some ideas from the book are [here](https://www.youtube.com/watch?v=tQsIlnuAB9E) and [here](https://www.youtube.com/watch?v=mY5SiG-3gn4)
 * And watch all the movies. We talked about Parasite, but also Jojo Rabbit is great for how to build a dramatic narrative without a tied up resolution.
+* Some machine learning experiments: Here's [what I showed in class](https://twitter.com/juliettecezzar/status/1232434469237248002), created using StyleGAN2, if you want to play around a bit you can use [RunwayML](https://runwayml.com/), this was the [kitty pix2pix demo](https://affinelayer.com/pixsrv/)
 
 
 ### 9-10
