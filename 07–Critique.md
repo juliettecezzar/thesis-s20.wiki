@@ -7,6 +7,17 @@
 
 * Make the next iteration of your project. The whole thing, at the full scale. It's ok if you're missing content, because the thesis isn't about the content. All the content does is show what you're interested in. 
 
+## Class notes
+* We will talk in more detail about the questions below, but short answers in the meantime...
+* Portfolio sites I mentioned today: [Cargo](https://cargo.site/), [Semplice](https://www.semplice.com/)
+* Where to look for posted jobs. Type in what you're looking for in the search bar in Google. If it's product design internships in Austin, just type "product design internship Austin." Or "junior designer agency new york." If you want to work at places that don't post jobs (most places with <30 employees), write to the studio with an email and a portfolio link attached. Yes, again, just Google it.
+* How to know what's good: your first job is an extension of your education. Think about what you will learn and who you will learn it from. 
+* What jobs pay: you can get basic info on salaries on glassdoor.com but this won't really give you any usable information. The market is the market: people don't pay more because they don't know what's going on. They pay more either because it's hard to find people who can do the job, or the job is less easy or less desirable for whatever reason. If there's something you don't care so much about (difficult people, long hours, steep learning curve, unglamorous, etc.) looking for jobs that *specifically* have that attribute means you will get more for what you're putting in. 
+* On that note, this video is really helpful to explain: [Follow Your Passion is Bad Advice](https://99u.adobe.com/videos/22339/cal-newport-follow-your-passion-is-bad-advice) by Cal Newport
+* While we're on it, Cal Newport also wrote [Digital Minimalism](https://www.calnewport.com/books/digital-minimalism/), which you should all read
+* Also you should read or listen to [Make it Stick](https://www.amazon.com/Make-Stick-Science-Successful-Learning/dp/0674729013) by Peter C Brown to figure out how to maximize your learning; some ideas from the book are [here](https://www.youtube.com/watch?v=tQsIlnuAB9E) and [here](https://www.youtube.com/watch?v=mY5SiG-3gn4)
+* And watch all the movies. We talked about Parasite, but also Jojo Rabbit is great for how to build a dramatic narrative without a tied up resolution.
+
 
 ### 9-10
 * Talking about contingency planning
