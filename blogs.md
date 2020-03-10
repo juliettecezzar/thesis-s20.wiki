@@ -23,3 +23,7 @@
 [Jyudeh Jarrett](https://maokai.tumblr.com/)
 
 [Ellie Wolfond](https://wolfeway.tumblr.com/)
+
+[Delaney Poitras](https://poitd411.tumblr.com/)
+
+[Kaitlyn Amable](https://blogkcama.tumblr.com/)
