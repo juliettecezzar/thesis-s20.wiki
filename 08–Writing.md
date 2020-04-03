@@ -6,8 +6,8 @@
 * https://NewSchool.zoom.us/j/4323028559
 * Meeting ID: 432 302 8559 (this will be the id for all our class meetings)
 
-[Video presentation on writing with captions](https://www.youtube.com/watch?v=bEzSNJupfyc&feature=youtu.be)
-[Presentation slides with links](https://docs.google.com/presentation/d/1w5debyGZ6tXIPtpTjHbJgTu0a4TB56rDWUbM-hP2Sow/edit)
+* [Video presentation on writing with captions](https://www.youtube.com/watch?v=bEzSNJupfyc&feature=youtu.be)
+* [Presentation slides with links](https://docs.google.com/presentation/d/1w5debyGZ6tXIPtpTjHbJgTu0a4TB56rDWUbM-hP2Sow/edit)
 
 
 
