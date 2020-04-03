@@ -18,6 +18,6 @@
 3. Story 3: Imagine your current project in the future.
 
 ## Exercise 2
-* By 4pm: Write 200–250 words about your thesis. Explain the situation or question you are addressing, describe your projects and responses from last semester and this semester, and tell your designer-reader what will happen next. Post it to this Google Presentation. 
+* By 4pm: Write 200–250 words about your thesis. Explain the situation or question you are addressing, describe your projects and responses from last semester and this semester, and tell your designer-reader what will happen next. Post it to this [Google Presentation](https://docs.google.com/presentation/d/1rLhH7jG_jzh9AEcQLSLfGh88FMKuNNs6aw64hK2jx38/edit#slide=id.p). 
 * By 5pm: Go into the presentation, choose one piece of writing, and highlight what, so what, now what. Underline all words that you think might not be understood by everyone. I will also post feedback in the Google Presentation.
 
