@@ -7,7 +7,7 @@
 * [Presentation slides with links](https://docs.google.com/presentation/d/16D18LE-o-5CNTUKAokMU6t1MFDPddUO49rz_XgcgO_A/edit#slide=id.g7318b02d68_0_116)
 
 ## Exercise 1
-* Find 3 examples of work documentation that aligns with how you would like to document your own project(s)
+* Find 3 examples of work documentation that aligns with how you would like to document your own project(s). Look at the sites of studios you admire, or at portfolios of past alumni (which you can find through [bfacd.parsons.edu](https://bfacd.parsons.edu/)).
 * In a new Google Doc, describe in writing (100 +/- words) what the documentation you found communicates to you. Include a link to the example at the top, before your analysis.
 
 ## Exercise 2
