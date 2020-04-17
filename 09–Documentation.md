@@ -3,7 +3,7 @@
 * Meeting ID: 432 302 8559 (this will be the id for all our class meetings) password: thesis
 * If you do not have access to good wi-fi, you can also join by phone with the details in the calendar invitation.
 
-* [Video presentation on presentation with captions](https://www.youtube.com/watch?v=dMidyMUOuo8)
+* [Video presentation on documentation with captions](https://www.youtube.com/watch?v=dMidyMUOuo8)
 * [Presentation slides with links](https://docs.google.com/presentation/d/16D18LE-o-5CNTUKAokMU6t1MFDPddUO49rz_XgcgO_A/edit#slide=id.g7318b02d68_0_116)
 
 ## Exercise 1
