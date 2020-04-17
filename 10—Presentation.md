@@ -5,12 +5,12 @@
 
 * If you do not have access to good wi-fi, you can also join by phone with the details in the calendar invitation.
 
-## 11–12:
+## 11–12: Presentation video
 * Video presentation on presentation with captions
 
 * Presentation slides with links
 
-##Exercise 
+## 12–1: Exercise 
 * Have your thesis statement available in front of you (printed, on your phone, on your desktop).
 * Open up zoom and select "New Meeting." 
 * Hit "Record" and select "Record to the cloud."
@@ -20,3 +20,7 @@
 
 * Post a link to the google doc to the #presentation channel in Slack.
 
+## 1:30–2:40: All-class reflection
+
+* https://NewSchool.zoom.us/j/4323028559
+* Meeting ID: 432 302 8559 (this will be the id for all our class meetings) password: thesis
