@@ -6,9 +6,9 @@
 * If you do not have access to good wi-fi, you can also join by phone with the details in the calendar invitation.
 
 ## 11–12: Presentation video
-* Video presentation on presentation with captions
+* [Video presentation on presentation with captions](https://www.youtube.com/watch?v=teVo5bpH15A)
 
-* Presentation slides with links
+* [Presentation slides with links](https://docs.google.com/presentation/d/1gjuIKhaUi9FmELo57yvceWoIYqTW8pTR8hxF_jmvXS0/edit#slide=id.g733b879e34_0_2)
 
 ## 12–1: Exercise 
 * Have your thesis statement available in front of you (printed, on your phone, on your desktop).
