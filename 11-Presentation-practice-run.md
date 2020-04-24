@@ -12,4 +12,5 @@
 * https://NewSchool.zoom.us/j/4323028559
 * Meeting ID: 432 302 8559 (this will be the id for all our class meetings) password: thesis
 
-## By next Tuesday 9am EST: I will put links to all of the presentations into a sheet, 5 of them will be yours to watch and comment on, look for your name
+## By next Tuesday 9am EST
+* I will put links to all of the presentations into a sheet, 5 of them will be yours to watch and comment on, look for your name
