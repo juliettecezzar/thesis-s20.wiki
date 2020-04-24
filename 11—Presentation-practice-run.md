@@ -5,7 +5,6 @@
 * If you do not have access to good wi-fi, you can also join by phone with the details in the calendar invitation.
 
 ## 12-1: Break
-* [Video presentation on presentation with captions](https://www.youtube.com/watch?v=teVo5bpH15A)
 
 ## 1:00–2:50: 6 remaining presentations
 
