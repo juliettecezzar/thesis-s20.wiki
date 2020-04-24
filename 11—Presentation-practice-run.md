@@ -12,4 +12,11 @@
 * Meeting ID: 432 302 8559 (this will be the id for all our class meetings) password: thesis
 
 ## By next Tuesday 9am EST
-* I will put links to all of the presentations into a sheet, 5 of them will be yours to watch and comment on, look for your name
+* I have the links to the videos here: https://docs.google.com/spreadsheets/d/15RihhlzLNXw0qZtpuElajC8SQtYZjrKBv3f6UN1AcKk/edit#gid=232768933
+
+1) Find your name in the bottom tabs/sheets, click on it
+2) Watch the video for each of the students listed
+3) Fill out the comments with both positive feedback and things to improve
+
+
+(Apologies for the rough slicing of the videos… I didn’t spend too long fussing in iMovie.)
